@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Calibration videos and generated artifacts can be huge.
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.exr
+*.zip
+
+calibration*.yaml
+calibration*.json
+*_debug/
+*_preview.jpg
+*_preview.png
+
+!.github/
+!examples/
+!docs/
